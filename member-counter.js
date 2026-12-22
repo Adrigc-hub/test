@@ -1,11 +1,1 @@
-member count 0
-
-onjoining +1
-
-onleave -1
-
-players 0 
-
-game "place holder" 
-
-​memberCount 0
+const game = { name: "place holder", players: [], memberCount: 0, onjoining: +1 player, on leave: -1 player, filter players when length = 100
