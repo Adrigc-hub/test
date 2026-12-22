@@ -6,6 +6,6 @@ onleave: -1
 
 players: 0 
 
-pame: "place holder" 
+game: "place holder" 
 
 ​memberCount: 0
