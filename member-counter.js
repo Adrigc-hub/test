@@ -1,11 +1,11 @@
-member count: 0
+member count 0
 
-onjoining: +1
+onjoining +1
 
-onleave: -1
+onleave -1
 
-players: 0 
+players 0 
 
-game: "place holder" 
+game "place holder" 
 
-​memberCount: 0
+​memberCount 0
