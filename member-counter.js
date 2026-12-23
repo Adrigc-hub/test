@@ -1,1 +1,1 @@
-const game = { name: "place holder", players: [push onjoining filter onleaving], memberCount: 0, onjoining: +1 player to memberCount, onleave: -1 player to memberCount, maxPlayers: 100
+const game = { name: "place holder", players: [push onjoining filter onleave], memberCount: 0, onjoining: +1 player to memberCount, onleave: -1 player to memberCount, maxPlayers: 100
